@@ -4,7 +4,7 @@ With an Ore-Generator you'll be able to get Cobblestone and Ores.
 
 **Here is a picture of an Ore-Generator:**
 
-![](https://user-images.githubusercontent.com/30383605/53842830-e755fc00-3fa0-11e9-9bdf-2c827f05245f.JPG))
+![](https://user-images.githubusercontent.com/30383605/53842830-e755fc00-3fa0-11e9-9bdf-2c827f05245f.JPG)
 
 
 There is an infinite number of levels for the Ore-Generator.
@@ -18,5 +18,5 @@ When you hit 100% on the bar you'll get a better Ore-Generator.
 
 **You can see your chances of every block with **/is ore**.**
 
-https://user-images.githubusercontent.com/30383605/53843201-f7221000-3fa1-11e9-8f37-ab8e3f00d9ce.png
+![](https://user-images.githubusercontent.com/30383605/53843201-f7221000-3fa1-11e9-8f37-ab8e3f00d9ce.png)
 
