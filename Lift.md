@@ -1,13 +1,22 @@
 # Lift
 
-To build a Lift you have to place a sign with the following label.
+**Construction:**
 
-**1. Line: [LIFT]**
-**2. Line: UP or DOWN**
+There must be at least two signs on the same y-axis for the lift to work.
+The lower sign needs the following:
+
+**[Lift]**
+
+**Up**
 
 
-Then place a sign again on another level and label it again.
+The upper sign needs:
 
+**[Lift]**
+
+**down**
+
+Afterward, the elevator is ready to be used. Just right click the sign.
 
 ![image](https://user-images.githubusercontent.com/30383605/53950885-811ac780-40cd-11e9-815a-a622992b4e4b.png)
 
